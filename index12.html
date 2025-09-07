@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khảo sát trải nghiệm</title>
+    <style>
+        body{
+            display: flex;
+            background-color: rgb(245, 245, 242);
+            font-family: Arial, Helvetica, sans-serif;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        form{
+            background-color: white;
+            width: 300px;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 5px 7px 15px rgba(157, 228, 241, 0.8);
+        }
+        h3{
+            font-weight: 600;
+            color: rgb(138, 199, 220);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        label{
+            display: inline-block;
+            margin: 5px 0;
+        }
+        input[type="text"], 
+        input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: 2px solid lightblue;
+            box-sizing: border-box;
+        }
+        #gui{
+            background-color: lightblue;
+            border-radius: 15px;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        #gui:hover{
+            background-color: rgb(100, 180, 220);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h3>Khảo sát trải nghiệm sử dụng web của khách hàng</h3>
+        
+        <label for="name">Tên khách hàng:</label>
+        <input id="ten" type="text" name="name">
+
+        <p>Giới tính:
+            <input type="radio" id="male" name="Gender" value="male">
+            <label for="male">Nam</label>
+            
+            <input type="radio" id="female" name="Gender" value="female">
+            <label for="female">Nữ</label>
+            
+            <input type="radio" id="other" name="Gender" value="other">
+            <label for="other">Khác</label>
+        </p>
+
+        <p>Mức độ hài lòng:
+            <input type="radio" id="bad" name="attitude" value="bad">
+            <label for="bad">Chưa hài lòng</label>
+
+            <input type="radio" id="average" name="attitude" value="average">
+            <label for="average">Hài lòng</label>
+
+            <input type="radio" id="good" name="attitude" value="good">
+            <label for="good">Tốt</label>
+        </p>
+
+        <input type="submit" value="Gửi" id="gui">
+    </form>
+</body>
+</html>
